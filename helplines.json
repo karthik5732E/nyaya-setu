@@ -1,0 +1,62 @@
+{
+  "general_legal_aid": {
+    "name": "NALSA — National Legal Services Authority",
+    "number": "15100",
+    "description": "Free legal aid for anyone who cannot afford a lawyer",
+    "available": "Monday to Saturday, 9 AM to 5 PM"
+  },
+  "women_safety": {
+    "name": "Women Helpline (National)",
+    "number": "181",
+    "description": "For women facing harassment, domestic violence, or any threat",
+    "available": "24/7"
+  },
+  "domestic_violence": {
+    "name": "NCW — National Commission for Women",
+    "number": "7827170170",
+    "description": "Complaints about domestic violence, dowry harassment, women's rights",
+    "available": "Monday to Saturday, 9 AM to 5 PM"
+  },
+  "child_protection": {
+    "name": "Childline India",
+    "number": "1098",
+    "description": "Child abuse, missing children, child rights protection",
+    "available": "24/7"
+  },
+  "labour_rights": {
+    "name": "Labour Helpline",
+    "number": "14567",
+    "description": "Wage disputes, workplace exploitation, labour law violations",
+    "available": "Monday to Saturday, 9 AM to 5 PM"
+  },
+  "consumer_rights": {
+    "name": "National Consumer Helpline",
+    "number": "1915",
+    "description": "Defective products, service complaints, online fraud",
+    "available": "Monday to Saturday, 9:30 AM to 5:30 PM"
+  },
+  "police": {
+    "name": "Police Emergency",
+    "number": "100",
+    "description": "Immediate police help for any crime or emergency",
+    "available": "24/7"
+  },
+  "rti_help": {
+    "name": "RTI Helpline (Govt of India)",
+    "number": "011-24624302",
+    "description": "Help with filing RTI applications, follow-up with government offices",
+    "available": "Monday to Friday, 10 AM to 5 PM"
+  },
+  "cyber_crime": {
+    "name": "Cyber Crime Helpline",
+    "number": "1930",
+    "description": "Online fraud, social media harassment, cyber blackmail, UPI fraud",
+    "available": "24/7"
+  },
+  "land_disputes": {
+    "name": "Revenue Department / Tehsildar Office",
+    "number": "Visit your District Collectorate",
+    "description": "Land acquisition disputes, property rights, land records",
+    "available": "Monday to Saturday, 10 AM to 4 PM"
+  }
+}

@@ -1,0 +1,6 @@
+chroma_db/
+indian_laws_pdf/
+node_modules/
+__pycache__/
+*.pyc
+dist/

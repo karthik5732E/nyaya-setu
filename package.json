@@ -1,0 +1,51 @@
+{
+  "name": "nyaya-setu",
+  "version": "1.0.0",
+  "description": "Nyaya Setu — Private Offline Legal AI Assistant for Indian Law",
+  "main": "electron/main.js",
+  "author": "Nyaya Setu",
+  "license": "MIT",
+  "scripts": {
+    "start":       "electron .",
+    "build:win":   "electron-builder --win --x64",
+    "build:mac":   "electron-builder --mac",
+    "build:linux": "electron-builder --linux --x64"
+  },
+  "build": {
+    "appId": "com.nyayasetu.app",
+    "productName": "Nyaya Setu",
+    "copyright": "Nyaya Setu Legal AI",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "electron/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "icon": "assets/icon.ico"
+    },
+    "mac": {
+      "target": [{ "target": "dmg", "arch": ["x64", "arm64"] }],
+      "icon": "assets/icon.icns",
+      "category": "public.app-category.productivity"
+    },
+    "linux": {
+      "target": [{ "target": "AppImage", "arch": ["x64"] }],
+      "icon": "assets/icon.png",
+      "category": "Office"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowDirChange": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Nyaya Setu"
+    }
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.0.0"
+  }
+}
